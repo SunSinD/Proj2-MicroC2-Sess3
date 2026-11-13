@@ -6,7 +6,7 @@
 <div align="center">
   <img src="https://i.imgur.com/2rBe5qx.png" alt="Projet 2" width="500" height="800">
 
-  <h1 align="center">Projet 2 - Jeu sur matrice DEL</h1>
+  <h1 align="center">Projet 2 : Jeu sur matrice DEL</h1>
 
   <p align="center">
     Projet d'école pour le cours <strong>243-33A-MO : Microcontrôleur 2</strong><br />
@@ -24,33 +24,25 @@ Le joueur déplace un viseur avec les boutons et doit toucher les cibles avant q
 
 ## Gameplay
 
-- L'écran de départ montre le nombre de vies et l'état du God Mode.
-- Les boutons directionnels déplacent le viseur.
-- Le bouton `B` sert à tirer sur une cible.
-- Les cibles grossissent avec le temps.
-- Si une cible n'est pas touchée assez vite, le joueur perd une vie.
-- Le bouton `A` termine la partie.
-- Le bouton `C` démarre une partie ou retourne au menu après le game over.
-- Le meilleur score est sauvegardé dans l'EEPROM.
+L'écran de départ montre le nombre de vies et l'état du God Mode.
+
+Les boutons directionnels déplacent le viseur. Le bouton `B` sert à tirer sur une cible. Les cibles grossissent avec le temps. Si une cible n'est pas touchée assez vite, le joueur perd une vie.
+
+Le bouton `A` termine la partie. Le bouton `C` démarre une partie ou retourne au menu après le game over. Le meilleur score est sauvegardé dans l'EEPROM.
 
 ## Fonctionnalités
 
-- Écran titre, jeu et écran game over.
-- Viseur contrôlé avec les boutons.
-- Cibles créées avec une classe `Ball`.
-- Lecture de l'encodeur avec une interruption.
-- Timer 3 configuré en interruption.
-- God Mode contrôlé avec le potentiomètre.
-- Sauvegarde du meilleur score avec l'EEPROM.
-- Document de conception inclus : `Game_Design_Document.docx`.
+Le jeu a un écran titre, l'écran de jeu et un écran game over. Le viseur est contrôlé avec les boutons et les cibles sont créées avec une classe `Ball`.
+
+L'encodeur est lu avec une interruption et le Timer 3 est configuré en interruption. Le God Mode est contrôlé avec le potentiomètre et le meilleur score est sauvegardé avec l'EEPROM.
+
+Le document de conception est inclus : `Game_Design_Document.docx`.
 
 ## Fait avec
 
-- [![C++][cpp-shield]][cpp-url]
-- Arduino Mega 2560
-- PlatformIO
-- Arduino Framework
-- MOMO RGB Matrix
+[![C++][cpp-shield]][cpp-url]
+
+Arduino Mega 2560, PlatformIO, Arduino Framework et MOMO RGB Matrix.
 
 ## Structure du projet
 
