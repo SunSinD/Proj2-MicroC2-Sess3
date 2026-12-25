@@ -36,7 +36,6 @@ Le jeu a un écran titre, l'écran de jeu et un écran game over. Le viseur est 
 
 L'encodeur est lu avec une interruption et le Timer 3 est configuré en interruption. Le God Mode est contrôlé avec le potentiomètre et le meilleur score est sauvegardé avec l'EEPROM.
 
-Le document de conception est inclus : `Game_Design_Document.docx`.
 
 ## Fait avec
 
@@ -48,7 +47,6 @@ Arduino Mega 2560, PlatformIO, Arduino Framework et MOMO RGB Matrix.
 
 ```text
 .
-|-- Game_Design_Document.docx
 |-- platformio.ini          # Configuration PlatformIO
 |-- src/main.cpp            # Code principal du jeu
 |-- include/bits_manip.h    # Déclarations des fonctions
